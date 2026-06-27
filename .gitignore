@@ -23,10 +23,11 @@ ipython_config.py
 
 # ---- Data & generated output ----
 # Keep folder structure but ignore large/generated artifacts.
-data/raw/
-data/processed/
-Output/
-output/
+data/raw/*
+data/processed/*
+Output/*
+output/*
+!**/.gitkeep
 *.csv
 *.parquet
 *.xlsx
